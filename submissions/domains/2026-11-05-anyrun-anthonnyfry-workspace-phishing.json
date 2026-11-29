@@ -1,0 +1,9 @@
+{
+  "domain": "om.anthonnyfry.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-05",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN observed on Nov. 4–5, 2026 that this exact host served an embedded fake Google Workspace sign-in form and received submitted credentials at /st and /e. Match only this host. Source: https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/"
+}

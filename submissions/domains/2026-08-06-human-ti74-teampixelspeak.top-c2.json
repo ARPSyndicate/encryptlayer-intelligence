@@ -1,0 +1,9 @@
+{
+  "domain": "teampixelspeak.top",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-08-06",
+  "reportedBy": "Aether-0",
+  "evidence": "HUMAN Satori\u2019s TI-74 IOC snapshot lists teampixelspeak.top among four exfiltration/C2 domains. The report describes stolen checkout card and billing data being sent to attacker infrastructure; its IOC snapshot was valid as of 2026-08-06 and is historical point-in-time evidence. Source: https://www.humansecurity.com/learn/blog/when-the-ad-is-real-but-the-checkout-is-a-trap-a-magecart-style-campaign-skimming-live-storefronts/"
+}

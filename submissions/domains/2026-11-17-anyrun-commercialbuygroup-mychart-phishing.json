@@ -1,0 +1,9 @@
+{
+  "domain": "commercialbuygroup.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN reported this exact host at /medicarekit/ as the final fraudulent order form in the MyChart survey campaign, collecting personal and delivery details and requesting a $10.55 processing fee. The report did not observe the subsequent payment stage. Source: https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "kensyu.es.shiga-med.ac.jp",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-19",
+  "reportedBy": "Aether-0",
+  "evidence": "CERT Polska published a Nov. 19, 2026 warning about a PGE refund phishing campaign. Its report image shows this exact host serving a counterfeit PGE eBOK login page; the accompanying text says credentials entered on the fake page are sent to the attackers. Match only this host, not the legitimate parent domain. Source: https://moje.cert.pl/komunikaty/2026/218/falszywe-informacje-o-zwrocie-za-energie-elektryczna/"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "jmlh.morelessty.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-10-08",
+  "reportedBy": "Aether-0",
+  "evidence": "Cisco Talos lists this exact host in the UAT-11985 IOC file accompanying its analysis of an operator-driven Google credential-phishing/AitM kit. The report documents HTTP and WebSocket communications used for credential capture and real-time MFA relay. Oct. 8, 2026 is the report-confirmation date. Match only this host. Sources: https://blog.talosintelligence.com/uat-11985/ and https://github.com/Cisco-Talos/IOCs/blob/main/2026/10/uat-11985.txt"
+}

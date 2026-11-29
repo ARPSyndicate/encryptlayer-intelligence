@@ -1,0 +1,9 @@
+{
+  "domain": "naverio.boats",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN reported this exact host as the fraudulent MyChart customer-survey landing page active through Nov. 17, 2026; the survey collected personal and delivery details before the final offer step. No payment completion is claimed. Source: https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/"
+}
