@@ -1,0 +1,9 @@
+{
+  "network": "47.106.197.183",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "HUMAN Satori's BADBOX 3.0 report lists 47.106.197.183:8802 as a module-downloader C2 for encrypted secondary payloads. Source published 2026-11-18: https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/. Date observed is source confirmation on 2026-11-29; no firsthand traffic observation is claimed."
+}
