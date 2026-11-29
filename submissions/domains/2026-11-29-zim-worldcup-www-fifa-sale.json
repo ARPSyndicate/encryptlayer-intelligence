@@ -1,0 +1,9 @@
+{
+  "domain": "www.fifa.sale",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "The source IOC set associates this exact host with Zimperium zLabs' 2026 World Cup ticket, retail, or recruitment phishing campaigns, which the report describes as stealing credentials or payment data. Exact-host scope. Source confirmation: 2026-11-29; this does not claim current reachability. Sources: https://zimperium.com/blog/world-cup-2026-mobile-targeted-phishing-the-global-social-engineering-threat https://github.com/Zimperium/IOC/tree/master/2026-06-WCPhishing"
+}

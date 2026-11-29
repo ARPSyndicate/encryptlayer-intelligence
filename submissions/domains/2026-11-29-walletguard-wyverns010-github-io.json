@@ -1,0 +1,9 @@
+{
+  "domain": "wyverns010.github.io",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-25",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware documents this account among 22 GitHub Pages deployments that independently served the campaign's fake WalletGuard verification page. The exact-host match limits scope to this malicious tenant on shared github.io infrastructure. Source confirmation: 2026-11-25. https://opensourcemalware.com/blog/walletguard-phishing-campaign"
+}

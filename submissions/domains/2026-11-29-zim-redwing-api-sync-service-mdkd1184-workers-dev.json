@@ -1,0 +1,9 @@
+{
+  "domain": "api-sync-service.mdkd1184.workers.dev",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's official RedWing IOC archive lists this exact API-sync host among campaign domains; the report documents RedWing's bidirectional WebSocket C2 and data exfiltration. Exact tenant scope on shared workers.dev hosting. Source confirmation: 2026-11-29; no current reachability is claimed. https://zimperium.com/blog/redwing-a-mobile-malware-as-a-service-operation https://github.com/Zimperium/IOC/tree/master/2026-07-RedWing"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "hack-money-xpack.vercel.app",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware's report 'XPACK Malware Disguises Cryptocurrency Extortion as NPM Package Monetization' (published 2026-02-09) documents this exact Vercel tenant as the malware payment-gating/C2 server contacted during npm installation. Exact-host scope is used for this tenant; source reviewed 2026-11-29, which does not claim current host reachability. Source: https://opensourcemalware.com/blog/xpack-attack-cryptocurrency-extortion-disguised-as-npm-package-monetization"
+}

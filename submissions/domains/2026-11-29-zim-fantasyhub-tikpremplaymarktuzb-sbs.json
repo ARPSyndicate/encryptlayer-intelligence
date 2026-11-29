@@ -1,0 +1,9 @@
+{
+  "domain": "tikpremplaymarktuzb.sbs",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's Fantasy Hub analysis documents counterfeit app-store/Telegram phishing pages used to lure victims into installing the RAT and lists this exact lure host in its official IOC archive. Exact-host scope; source confirmation: 2026-11-29; this does not claim current reachability. Sources: https://zimperium.com/blog/fantasy-hub-another-russian-based-rat-as-m-a-a-s https://github.com/Zimperium/IOC/tree/master/2025-11-FantasyHUB"
+}

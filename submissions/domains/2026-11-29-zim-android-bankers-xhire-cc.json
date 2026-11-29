@@ -1,0 +1,9 @@
+{
+  "domain": "xhire.cc",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's 2026-04-16 Android Bankers analysis identifies xhire[.]cc as the Astrinox infection website: Android visitors received the trojan APK while the iOS page imitated the Apple App Store. This exact host is source-confirmed, not currently reachability-verified. https://zimperium.com/blog/android-bankers-4-campaigns-in-a-row"
+}

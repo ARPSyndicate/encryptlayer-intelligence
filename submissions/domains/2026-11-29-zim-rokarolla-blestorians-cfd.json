@@ -1,0 +1,9 @@
+{
+  "domain": "blestorians.cfd",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's Rokarolla analysis shows this exact domain in the malware's remotely supplied C2 domain list (update_config_domen). Report published 2026-06-16; source confirmation: 2026-11-29. This records source evidence and does not claim current reachability. Source: https://zimperium.com/blog/rokarolla-android-banker-with-complete-device-takeover-capabilities"
+}

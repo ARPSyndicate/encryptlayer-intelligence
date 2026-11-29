@@ -1,0 +1,9 @@
+{
+  "domain": "hsbc-global.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "The source IOC set associates this exact domain with RecruitTrap brand-impersonating recruitment scams that present mobile users with counterfeit login flows to steal corporate credentials. Exact-domain scope. Source confirmation: 2026-11-29; this does not claim current reachability. Sources: https://zimperium.com/blog/extended-rapid-response-zimperium-identifies-recruittrap-recruit-scams-are-targeting-enterprise-credentials-on-mobile https://github.com/Zimperium/IOC/tree/master/2026-08-RecruitTrap"
+}

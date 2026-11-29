@@ -1,0 +1,9 @@
+{
+  "domain": "infocontablidades.it.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's Rokarolla analysis identifies this exact malicious website as a distribution lure masquerading as popular apps such as TikTok or Google Chrome. Report published 2026-06-16; source confirmation: 2026-11-29. This records source evidence and does not claim current reachability. Source: https://zimperium.com/blog/rokarolla-android-banker-with-complete-device-takeover-capabilities"
+}

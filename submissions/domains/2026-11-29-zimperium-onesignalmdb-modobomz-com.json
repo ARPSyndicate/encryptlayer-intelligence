@@ -1,0 +1,9 @@
+{
+  "domain": "onesignalmdb.modobomz.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium zLabs' technical report identifies this exact host as command-and-control infrastructure for Android carrier-billing fraud campaign; the publisher's 2026-05-CarrierBillingFraud IOC archive lists the same endpoint. The report was published 2026-05-20; source-confirmation date: 2026-11-29. This records report evidence and does not claim current reachability. https://zimperium.com/blog/premium-deception-uncovering-a-global-android-carrier-billing-fraud-campaign https://github.com/Zimperium/IOC/tree/master/2026-05-CarrierBillingFraud"
+}
