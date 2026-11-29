@@ -1,0 +1,9 @@
+{
+  "network": "144.31.244.184",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB lists 144.31.244.184 in the C2-address IOC section of its 2026-10-28 technical analysis of seven CyberDakait Android malware families. Its research describes Android RAT command and data-exfiltration infrastructure in an ongoing campaign. 2026-11-29 is source-confirmation date, not a claim of current reachability. https://www.group-ib.com/blog/cyberdakait-seven-android-trojans-indian-banking/"
+}

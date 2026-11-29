@@ -1,0 +1,9 @@
+{
+  "domain": "theapi.the-x-services.xyz",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-10-08",
+  "reportedBy": "Aether-0",
+  "evidence": "STAR Labs traced Novinarya’s encrypted resolver to a Basalam seller profile whose bio decrypted to this exact command server; the report says it was live during analysis. Source-confirmation date: 2026-10-08; this does not claim current reachability. https://www.starlabs.sg/blog/2026/10-novinarya-an-android-stealer-that-hides-its-live-c2-in-a-shop-bio/"
+}
