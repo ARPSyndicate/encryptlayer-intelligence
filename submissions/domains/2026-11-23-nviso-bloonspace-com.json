@@ -1,0 +1,9 @@
+{
+  "domain": "bloonspace.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-23",
+  "reportedBy": "Aether-0",
+  "evidence": "NVISO’s November 23, 2026 ZQAgent backdoor analysis identifies this exact hostname as a domain used as ZQAgent backdoor C2; scope is limited to the reported malicious infrastructure. Source: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/"
+}

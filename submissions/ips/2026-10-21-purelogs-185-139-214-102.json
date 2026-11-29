@@ -1,0 +1,9 @@
+{
+  "network": "185.139.214.102",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-10-21",
+  "reportedBy": "Aether-0",
+  "evidence": "GBHackers\u2019 November 16, 2026 report summarizing Unit 42\u2019s PureLogs/PureRAT side-loading analysis identifies 185.139.214.102 as the TLS C2 address used by the PureLogs/PureRAT side-loaded payload; this submission is limited to the exact reported IPv4 address. Source: https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-16-DLL-side-loading-for-PureLogs-PureRAT.txt"
+}

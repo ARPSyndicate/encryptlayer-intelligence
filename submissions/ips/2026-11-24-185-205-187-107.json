@@ -1,0 +1,9 @@
+{
+  "network": "185.205.187.107",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point Research reports that Volant Manticore used this IP as Homa Framework C2 in August 2026. The source report was published November 24, 2026. Exact /32 only. Source: https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "setup-assistant.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "eSentire’s November 24, 2026 analysis of Vinci RAT delivered through a malicious Microsoft Store app identifies this exact hostname as an Electron backdoor / Vinci RAT C2 server; scope is limited to the reported malicious infrastructure. Source: https://www.esentire.com/blog/vinci-rat-lives-in-the-microsoft-store"
+}

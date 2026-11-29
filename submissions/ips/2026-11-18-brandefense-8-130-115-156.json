@@ -1,0 +1,9 @@
+{
+  "network": "8.130.115.156",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-18",
+  "reportedBy": "Aether-0",
+  "evidence": "Brandefense Odin Research’s November 19, 2026 report of confirmed malware C2 infrastructure identifies 8.130.115.156 as a confirmed Emotet command-and-control endpoint with an observation date reported in Odin Research’s indicator table; this submission is limited to the exact reported IPv4 address. Source: https://brandefense.io/odin-research/reports/tax-lures-to-hidden-desktops/"
+}

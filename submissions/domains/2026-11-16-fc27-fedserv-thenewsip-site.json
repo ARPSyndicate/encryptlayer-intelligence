@@ -1,0 +1,9 @@
+{
+  "domain": "fedserv.thenewsip.site",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Malwarebytes’ November 16, 2026 analysis of fake Prime Gaming / FC 27 reward pages identifies this exact hostname as a fake Prime Gaming / FC 27 reward page harvesting EA passwords and 2FA codes; scope is limited to the reported malicious infrastructure. Source: https://www.malwarebytes.com/blog/threat-intel/2026/11/fake-prime-gaming-x-fc-27-reward-site-harvests-ea-passwords-and-2fa-codes"
+}

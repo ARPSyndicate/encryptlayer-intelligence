@@ -1,0 +1,9 @@
+{
+  "domain": "rasedy.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-26",
+  "reportedBy": "Aether-0",
+  "evidence": "SOCRadar’s November 26, 2026 LostTrust/Eclipse ransomware analysis identifies this exact hostname as a ScreenConnect remote-access relay in the LostTrust/Eclipse operation; scope is limited to the reported malicious infrastructure. Source: https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/"
+}

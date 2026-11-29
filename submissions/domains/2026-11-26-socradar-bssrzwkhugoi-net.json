@@ -1,0 +1,9 @@
+{
+  "domain": "bssrzwkhugoi.net",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-26",
+  "reportedBy": "Aether-0",
+  "evidence": "SOCRadar’s November 26, 2026 LostTrust/Eclipse ransomware analysis identifies this exact hostname as a reported LostTrust/Eclipse ransomware command-and-control or callback domain; scope is limited to the reported malicious infrastructure. Source: https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/"
+}

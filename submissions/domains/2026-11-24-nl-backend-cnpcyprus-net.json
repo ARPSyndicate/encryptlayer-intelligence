@@ -1,0 +1,9 @@
+{
+  "domain": "nl-backend.cnpcyprus.net",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point Research's November 24, 2026 Volant Manticore report identifies this exact host as NetLock RMM C2 infrastructure used by the threat group; exact hostname only. Source: https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/"
+}

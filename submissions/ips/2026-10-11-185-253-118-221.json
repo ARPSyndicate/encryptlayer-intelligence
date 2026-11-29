@@ -1,0 +1,9 @@
+{
+  "network": "185.253.118.221",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-10-11",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point Research reports Volant Manticore routed its C2 domain to this new Saudi VPS on October 11, 2026 and describes it as victim-facing C2 infrastructure. Exact /32 only. Source: https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/"
+}

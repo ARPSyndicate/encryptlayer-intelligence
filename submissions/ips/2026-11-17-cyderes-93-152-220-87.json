@@ -1,0 +1,9 @@
+{
+  "network": "93.152.220.87",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Cyderes’ November 17, 2026 Tcherber analysis identifies 93.152.220.87 as a confirmed Tcherber C2/payload server; the report distinguishes it from malware-delivery infrastructure; this submission is limited to the exact reported IPv4 address. Source: https://www.cyderes.com/howler-cell/exposing-tcherber"
+}

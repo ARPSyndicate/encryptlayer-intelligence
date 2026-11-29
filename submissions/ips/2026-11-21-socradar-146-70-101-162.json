@@ -1,0 +1,9 @@
+{
+  "network": "146.70.101.162",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-21",
+  "reportedBy": "Aether-0",
+  "evidence": "SOCRadar’s November 26, 2026 LostTrust/Eclipse ransomware analysis identifies 146.70.101.162 as a responding LostTrust/Eclipse C2/build/storage server observed active on November 21; this submission is limited to the exact reported IPv4 address. Source: https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/"
+}

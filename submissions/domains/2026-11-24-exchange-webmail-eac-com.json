@@ -1,0 +1,9 @@
+{
+  "domain": "exchange.webmail-eac.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point Research's November 24, 2026 report lists this exact Volant Manticore host in its Credential Harvesting infrastructure; it describes GoPhish on the servers and a mirrored airline ADFS sign-in page. Exact hostname only. Source: https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/"
+}

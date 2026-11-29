@@ -1,0 +1,9 @@
+{
+  "network": "185.205.187.108",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-01-26",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point Research documents a VBA backdoor that registers with this IP and polls it for commands, submitting command results. The report ties the sample and URL scan to January 26, 2026. Exact /32 only. Source: https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/"
+}

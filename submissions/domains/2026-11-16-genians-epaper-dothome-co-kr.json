@@ -1,0 +1,9 @@
+{
+  "domain": "epaper.dothome.co.kr",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Genians’ November 16, 2026 NodeLinkRAT analysis identifies this exact hostname as an alternate NodeLinkRAT command-and-control host; scope is limited to the reported malicious infrastructure. Source: https://www.genians.co.kr/en/blog/threat_intelligence/nodelinkrat"
+}

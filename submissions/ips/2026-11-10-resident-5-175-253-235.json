@@ -1,0 +1,9 @@
+{
+  "network": "5.175.253.235",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-10",
+  "reportedBy": "Aether-0",
+  "evidence": "RESIDENT.NGO’s November 2026 analysis of malware impersonating Moldova’s National Bank and Ministry of Finance identifies 5.175.253.235 as the resolving host for tupnlaf.top, an active malware command server; this submission is limited to the exact reported IPv4 address. Source: https://resident.ngo/lab/writeups/malware-campaign-impersonates-moldovas-national-bank-and-ministry-of-finance-november-2026"
+}
