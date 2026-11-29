@@ -1,0 +1,9 @@
+{
+  "domain": "d19v1tntmz2i98.cloudfront.net",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-02-21",
+  "reportedBy": "Aether-0",
+  "evidence": "Securelist identifies this exact AWS-generated CloudFront hostname as an OpsAgent C2 endpoint and gives its first-seen date as 21 February 2026. Match only this tenant hostname; no shared CloudFront IP is submitted. Source confirmation: 2026-11-18. Source: https://securelist.com/auditteam-opsagent-forced-audit/122031/"
+}

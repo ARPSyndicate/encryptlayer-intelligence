@@ -1,0 +1,9 @@
+{
+  "domain": "walletguard-c2.walletcheck.workers.dev",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-25",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware's analysis of the recovered walletguard-cli 0.4.1 source identifies this exact dedicated Worker hostname as the command-and-control/exfiltration endpoint for stolen bundles. Shared webhook.site and GitHub Pages infrastructure is excluded. Source confirmation: 2026-11-25. https://opensourcemalware.com/blog/walletguard-phishing-campaign"
+}

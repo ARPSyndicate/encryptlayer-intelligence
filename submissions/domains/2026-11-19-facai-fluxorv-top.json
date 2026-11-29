@@ -1,0 +1,9 @@
+{
+  "domain": "fluxorv.top",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-19",
+  "reportedBy": "Aether-0",
+  "evidence": "BGD e-GOV CIRT reports fluxorv.top as hardcoded C2 infrastructure in the FaCai campaign and lists it with the recovered DLL configuration on ports 443, 80 and 9999. The exact transport mapping is not included. 2026-11-19 is source confirmation, not firsthand observation. Source: https://dev.cirt.gov.bd/media?id=.pdf%2Fadv-facai-2026-11-19_161844-0.pdf"
+}

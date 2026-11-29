@@ -1,0 +1,9 @@
+{
+  "network": "195.123.6.29",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware's technical analysis identifies 195.123.6.29:443 as Enterotoxin's hard-coded controller and documents the /control and /results tasking endpoints. The report was published 2026-11-24; dateObserved records source confirmation. https://opensourcemalware.com/blog/enterotoxin-malware"
+}

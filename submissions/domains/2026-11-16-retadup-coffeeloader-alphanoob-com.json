@@ -1,0 +1,9 @@
+{
+  "domain": "alphanoob.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Kaspersky Securelist lists this exact hostname among the most active Retadup C2 servers. 2026-11-16 is the report source-confirmation date; the report does not provide a per-host observation date. Source: https://securelist.com/retadup-delivers-coffeeloader/121908/"
+}

@@ -1,0 +1,10 @@
+{
+  "vendorLabel": "Bazuka",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.tiktok.premium.pro"
+  ],
+  "dateObserved": "2026-11-18",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric identifies com.tiktok.premium.pro as the package launched by the Bazuka dropper; the article describes the analyzed APK as a malware downloader/dropper for the Bazuka framework. 2026-11-18 is source confirmation, not firsthand observation. Source: https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "api.internet-speed-check.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Kaspersky Securelist identifies internet-speed-check.com as the CoffeeLoader C2 and shows a payload request with this exact Host header. Exact host only. 2026-11-16 is source confirmation, not firsthand observation. Source: https://securelist.com/retadup-delivers-coffeeloader/121908/"
+}
