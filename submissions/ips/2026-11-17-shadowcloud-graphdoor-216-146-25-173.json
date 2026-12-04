@@ -1,0 +1,9 @@
+{
+  "network": "216.146.25.173",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Securelist lists this exact address in the Operation ShadowCloud GraphDoor “Proxy C2 server” infrastructure table. The source gives no per-address observation date; 2026-11-17 is source confirmation, not firsthand observation. Source: https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+}

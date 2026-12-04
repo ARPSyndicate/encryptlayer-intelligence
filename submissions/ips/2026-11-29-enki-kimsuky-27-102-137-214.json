@@ -1,0 +1,9 @@
+{
+  "network": "27.102.137.214",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "ENKI WhiteHat's technical analysis lists this exact IPv4 address in Appendix B under C&C and associates it with DOCSWAP Android RAT infrastructure. The report published 2025-12-16; source confirmation: 2026-11-29. Exact /32 only; this records source evidence and does not claim current reachability. Source: https://www.enki.co.kr/en/media-center/blog/kimsuky-distributing-malicious-mobile-app-via-qr-code"
+}

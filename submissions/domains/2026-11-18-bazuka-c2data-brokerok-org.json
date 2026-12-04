@@ -1,0 +1,9 @@
+{
+  "domain": "c2data.brokerok.org",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-18",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric found this exact subdomain embedded in Bazuka trojan code and in the downloader certificate as part of its C2 infrastructure. Match only this hostname; the report says it is fronted by Cloudflare. 2026-11-18 is source confirmation, not firsthand observation. Source: https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all"
+}

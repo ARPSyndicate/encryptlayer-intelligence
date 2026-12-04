@@ -1,0 +1,9 @@
+{
+  "domain": "bc.etlva.cn",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium zLabs' technical report identifies this exact host as command-and-control infrastructure for RatHat Android RAT; the publisher's 2026-09-RatHat IOC archive lists the same endpoint. The report was published 2026-09-16; source-confirmation date: 2026-11-29. This records report evidence and does not claim current reachability. https://zimperium.com/blog/rathat-ai-powered-mobile-threat-is-here-for-your-credentials-bank-accounts https://github.com/Zimperium/IOC/tree/master/2026-09-RatHat"
+}

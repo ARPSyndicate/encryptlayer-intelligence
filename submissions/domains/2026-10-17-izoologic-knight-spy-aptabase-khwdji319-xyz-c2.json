@@ -1,0 +1,9 @@
+{
+  "domain": "aptabase.khwdji319.xyz",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-10-17",
+  "reportedBy": "Aether-0",
+  "evidence": "iZOOlogic\u2019s static analysis identifies this exact host as the self-hosted telemetry collector used by the bundled Android RAT/miner; the report calls the Aptabase-based channel a lightweight telemetry/command channel. Source: https://izoologic.com/threat-advisory/knight-spy-mapping-a-telegram-based-android-rat-reseller-ecosystem/"
+}

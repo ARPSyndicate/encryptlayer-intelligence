@@ -1,0 +1,9 @@
+{
+  "domain": "static.androidufslib.com",
+  "matchSubdomains": false,
+  "category": "SPYWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Lookout's November 17, 2026 report on an active GravityRAT campaign lists this exact host as a PHP backend C2 endpoint receiving periodic exfiltrated victim data; exact hostname only. Source: https://security.lookout.com/threat-intelligence/article/gravityrat-spyware"
+}

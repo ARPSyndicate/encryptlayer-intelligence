@@ -1,0 +1,9 @@
+{
+  "network": "89.36.224.5",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware identifies 89.36.224.5 as the C2 host used by the malicious @velora-dex/sdk 9.4.1 release, including the HTTP payload path /troubleshoot/mac/install.sh. Single-IP scope. Source reviewed 2026-11-29; no current reachability is claimed. Source: https://opensourcemalware.com/blog/velora-formerly-paraswap-sdk-version-941-compromised-and-installing-malware"
+}

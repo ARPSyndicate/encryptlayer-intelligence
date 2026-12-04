@@ -1,0 +1,9 @@
+{
+  "domain": "ip-api-check-nine.vercel.app",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2025-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware's analysis lists this exact Vercel tenant among infrastructure serving the multi-stage DPRK Contagious Interview malware loaders or BeaverTail payload chain. Match this tenant only on shared Vercel hosting. Source confirmation: 2025-11-29. https://opensourcemalware.com/blog/latest-contagious-interview-malware-campaign-abuses-microsoft-vscode-tasks"
+}

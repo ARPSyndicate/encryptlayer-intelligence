@@ -1,0 +1,9 @@
+{
+  "domain": "myapps2fa.com",
+  "matchSubdomains": true,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-20",
+  "reportedBy": "Aether-0",
+  "evidence": "Unit 42’s November 20, 2026 analysis of affiliate vishing and credential theft identifies this dedicated domain and its subdomains as a dedicated root serving organization-specific AiTM/passkey credential-harvesting subdomains; scope is limited to the reported malicious infrastructure. Source: https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
+}

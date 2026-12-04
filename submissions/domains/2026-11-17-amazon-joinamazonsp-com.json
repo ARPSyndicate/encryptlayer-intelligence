@@ -1,0 +1,9 @@
+{
+  "domain": "joinamazonsp.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Malwarebytes’ November 17, 2026 analysis of fake Amazon job offers identifies this exact hostname as an Amazon-impersonation job-scam site used to solicit victims; scope is limited to the reported malicious infrastructure. Source: https://www.malwarebytes.com/blog/threat-intel/2026/11/amazon-job-offer-promises-5000-a-month-but-its-got-all-the-signs-of-a-scam"
+}

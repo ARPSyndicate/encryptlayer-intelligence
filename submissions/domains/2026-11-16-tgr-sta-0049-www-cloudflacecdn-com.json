@@ -1,0 +1,9 @@
+{
+  "domain": "www.cloudflacecdn.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Unit 42 explicitly lists this exact hostname in the KUKURAT C2 domain indicators for TGR-STA-0049; the report describes the RATs using HTTP/3 with HTTP/2 fallback for C2. Exact-host match only. 2026-11-16 is source confirmation, not firsthand observation. Source: https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/"
+}

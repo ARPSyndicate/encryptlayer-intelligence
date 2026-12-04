@@ -1,0 +1,9 @@
+{
+  "domain": "158.94.209.138.sslip.io",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Cyderes’ November 17, 2026 Tcherber analysis identifies this exact hostname as the exact Tcherber C2 panel hostname resolving through shared sslip.io wildcard DNS; scope is limited to the reported malicious infrastructure. Source: https://www.cyderes.com/howler-cell/exposing-tcherber"
+}

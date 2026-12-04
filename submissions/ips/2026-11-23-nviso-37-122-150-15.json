@@ -1,0 +1,9 @@
+{
+  "network": "37.122.150.15",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-23",
+  "reportedBy": "Aether-0",
+  "evidence": "NVISO’s November 23, 2026 ZQAgent backdoor analysis identifies 37.122.150.15 as a confirmed ZQAgent backdoor C2 address; this submission is limited to the exact reported IPv4 address. Source: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "amrbentaleb.github.io",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-25",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware documents https://amrbentaleb.github.io/wallet-security-check/ as the fake WalletGuard verification page that solicited wallet seed phrases and sent submitted data to the attacker-controlled collector. Source confirmation: 2026-11-25. https://opensourcemalware.com/blog/walletguard-phishing-campaign"
+}

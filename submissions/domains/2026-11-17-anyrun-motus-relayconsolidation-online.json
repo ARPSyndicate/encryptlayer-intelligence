@@ -1,0 +1,9 @@
+{
+  "domain": "motus.relayconsolidation.online",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN’s November 17, 2026 analysis of three US logistics phishing and malware campaigns identifies this exact hostname as a confirmed logistics-themed credential-harvesting page or attacker-controlled phishing sender; scope is limited to the reported malicious infrastructure. Source: https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/"
+}

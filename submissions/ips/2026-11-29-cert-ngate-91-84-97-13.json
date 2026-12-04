@@ -1,0 +1,9 @@
+{
+  "network": "91.84.97.13",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "CERT Polska decrypted an analyzed NGate sample's configuration and recovered this exact live C2 endpoint on TCP/5653; the report documents a plain-TCP channel relaying victims' NFC card data and PINs. Report published 2025-11-03; source confirmation: 2026-11-29. This records source evidence and does not claim current reachability. Source: https://cert.pl/en/posts/2025/11/analiza-ngate/"
+}

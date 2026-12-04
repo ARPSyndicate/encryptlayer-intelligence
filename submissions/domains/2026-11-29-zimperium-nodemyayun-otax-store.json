@@ -1,0 +1,9 @@
+{
+  "domain": "nodemyayun.otax.store",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium zLabs' technical report identifies this exact host as command-and-control infrastructure for Mantax Otax Android ransomware and spyware; the publisher's 2026-09-MantaxOtax IOC archive lists the same endpoint. The report was published 2026-09-09; source-confirmation date: 2026-11-29. This records report evidence and does not claim current reachability. https://zimperium.com/blog/mantax-otax-indonesian-mobile-ransomware-with-spyware-integration https://github.com/Zimperium/IOC/tree/master/2026-09-MantaxOtax"
+}

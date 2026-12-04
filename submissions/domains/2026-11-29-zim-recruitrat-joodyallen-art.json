@@ -1,0 +1,9 @@
+{
+  "domain": "joodyallen.art",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's official Android Bankers IOC command reference identifies https://joodyallen[.]art as RecruitRat's default C2 address; the report describes the family exfiltrating victim data over its C2 channel. Source confirmation: 2026-11-29; no current reachability is claimed. https://zimperium.com/blog/android-bankers-4-campaigns-in-a-row https://github.com/Zimperium/IOC/tree/master/2026-04-Multiple-Bankers"
+}

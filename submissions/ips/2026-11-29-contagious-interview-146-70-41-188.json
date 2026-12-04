@@ -1,0 +1,9 @@
+{
+  "network": "146.70.41.188",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2025-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware identifies 146.70.41.188 as the command-and-control/exfiltration server used by the Contagious Interview BeaverTail and Invisible Ferret payloads on TCP/1224. Single-address scope. Source confirmation: 2025-11-29. https://opensourcemalware.com/blog/latest-contagious-interview-malware-campaign-abuses-microsoft-vscode-tasks"
+}

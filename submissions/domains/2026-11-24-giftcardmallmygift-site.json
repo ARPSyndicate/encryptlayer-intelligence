@@ -1,0 +1,9 @@
+{
+  "domain": "giftcardmallmygift.site",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-24",
+  "reportedBy": "Aether-0",
+  "evidence": "FortiGuard Labs lists giftcardmallmygift.site as an observed example in its November 2026 confirmed malicious holiday-domain findings, under the matching delivery, retailer, gift-card, seasonal-prize, or shopping-phishing theme. Source confirmation: 2026-11-24. https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf"
+}

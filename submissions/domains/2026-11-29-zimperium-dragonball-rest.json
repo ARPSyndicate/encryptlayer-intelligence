@@ -1,0 +1,9 @@
+{
+  "domain": "dragonball.rest",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium zLabs' technical report identifies this exact host as command-and-control infrastructure for ClayRat updated Android spyware; the publisher's 2025-12-ClayRatv3 IOC archive lists the same endpoint. The report was published 2025-12-04; source-confirmation date: 2026-11-29. This records report evidence and does not claim current reachability. https://zimperium.com/blog/return-of-clayrat-expanded-features-and-techniques https://github.com/Zimperium/IOC/tree/master/2025-12-ClayRatv3"
+}

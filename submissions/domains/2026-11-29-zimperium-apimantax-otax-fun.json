@@ -1,0 +1,9 @@
+{
+  "domain": "apimantax.otax.fun",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's 2026-09-09 Mantax Otax analysis says the malware resolves its active command server from an operator-controlled GitHub repository and identifies this exact hostname. Source-confirmation date: 2026-11-29; this is not a claim of current reachability. https://zimperium.com/blog/mantax-otax-indonesian-mobile-ransomware-with-spyware-integration https://github.com/Zimperium/IOC/tree/master/2026-09-MantaxOtax"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "ekmt.tw",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Securelist maps the GraphDoor proxy infrastructure to this exact Cobalt Strike C2 domain; its infrastructure table ties ms.twnic.top to 103.106.230.33 and ekmt.tw to 123.58.205.105. Exact-host match only. Date is the 2026-11-17 report confirmation, not firsthand traffic observation. Source: https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+}

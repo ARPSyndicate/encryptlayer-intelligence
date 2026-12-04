@@ -1,0 +1,9 @@
+{
+  "network": "8.210.69.51",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "AhnLab ASEC identifies 8.210.69.51:9876 as the C2 server used by the Python RAT installed by tampered Q-Dir and DesktopOK installers. The RAT accepts commands and supports file transfer and screenshots. Source published 2026-11-26: https://asec.ahnlab.com/en/96827/. Date observed is source confirmation on 2026-11-29; no firsthand traffic observation is claimed."
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "trident-ww.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-05",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN observed on Nov. 4–5, 2026 that the invitation link redirected to this exact host at /ok/, where a Gmail-branded fake verification page began the credential-phishing chain leading to a fake Google Workspace form. Match only this host. Source: https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/"
+}

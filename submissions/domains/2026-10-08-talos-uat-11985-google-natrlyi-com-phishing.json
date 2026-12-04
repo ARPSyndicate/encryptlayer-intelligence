@@ -1,0 +1,9 @@
+{
+  "domain": "google.natrlyi.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-10-08",
+  "reportedBy": "Aether-0",
+  "evidence": "Cisco Talos published this host in the UAT-11985 IOC list on 2026-10-08. Its report describes a Google credential phishing kit that relays credentials and MFA challenges in real time; the IOC is an exact phishing URL host. Match only this host. Source: https://blog.talosintelligence.com/uat-11985/ and https://github.com/Cisco-Talos/IOCs/blob/main/2026/10/uat-11985.txt"
+}

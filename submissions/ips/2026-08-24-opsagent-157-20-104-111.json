@@ -1,0 +1,9 @@
+{
+  "network": "157.20.104.111",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-08-24",
+  "reportedBy": "Aether-0",
+  "evidence": "Securelist lists this exact address in the OpsAgent infrastructure table, with a first-seen date of 2026-08-24 and ASN AS136557. The report describes the implant\u2019s rotating C2 infrastructure; only this /32 is submitted. Source confirmation: 2026-11-18. https://securelist.com/auditteam-opsagent-forced-audit/122031/"
+}

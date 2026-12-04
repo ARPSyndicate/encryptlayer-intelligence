@@ -1,0 +1,9 @@
+{
+  "domain": "jeuduc-c3310-default-rtdb.firebaseio.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Cyble's GhostBat technical analysis lists this exact Firebase Realtime Database tenant as the malware's data-exfiltration server; the report describes UPI PIN submissions being sent to this endpoint and identifies it in the IOC table as the Firebase server. Published 2025-10-14, updated 2025-11-28; source confirmation: 2026-11-29. Exact host only; this records source evidence and does not claim current reachability. Source: https://cyble.com/blog/ghostbat-rat-inside-the-resurgence-of-rto-themed-android-malware/"
+}

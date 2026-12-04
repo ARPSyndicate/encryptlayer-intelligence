@@ -1,0 +1,9 @@
+{
+  "domain": "dmnw.api4321.cc",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-29",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium zLabs' technical report identifies this exact host as command-and-control infrastructure for GoldPickaxe Android banking trojan; the publisher's 2026-07-GoldPickaxe IOC archive lists the same endpoint. The report was published 2026-07-09; source-confirmation date: 2026-11-29. This records report evidence and does not claim current reachability. https://zimperium.com/blog/goldpickaxe-returns-when-your-biometric-information-is-as-important-as-your-money https://github.com/Zimperium/IOC/tree/master/2026-07-GoldPickaxe"
+}

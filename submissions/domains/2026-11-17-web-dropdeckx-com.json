@@ -1,0 +1,9 @@
+{
+  "domain": "web.dropdeckx.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Lookout's November 17, 2026 report identifies this exact host as C2 for the DropDeckX Windows RAT variant; exact hostname only. Source: https://security.lookout.com/threat-intelligence/article/gravityrat-spyware"
+}

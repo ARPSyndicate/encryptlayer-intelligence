@@ -1,0 +1,9 @@
+{
+  "network": "207.148.112.166",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-10-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Genians’ November 16, 2026 NodeLinkRAT analysis identifies 207.148.112.166 as a NodeLinkRAT C2 server, first observed on October 16, 2026; this submission is limited to the exact reported IPv4 address. Source: https://www.genians.co.kr/en/blog/threat_intelligence/nodelinkrat"
+}

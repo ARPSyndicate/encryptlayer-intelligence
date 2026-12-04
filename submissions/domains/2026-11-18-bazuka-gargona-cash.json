@@ -1,0 +1,9 @@
+{
+  "domain": "gargona.cash",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-18",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric associates gargona.cash with the server at 170.168.61.117 and identifies the server configuration’s ports 8443/8444 as Bazuka bot C2 and data channel. Exact domain only; no current reachability claim. 2026-11-18 is source confirmation. Source: https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all"
+}

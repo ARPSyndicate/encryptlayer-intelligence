@@ -1,0 +1,9 @@
+{
+  "network": "45.139.84.200",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-17",
+  "reportedBy": "Aether-0",
+  "evidence": "ANY.RUN’s November 17, 2026 analysis of three US logistics phishing and malware campaigns identifies 45.139.84.200 as the attacker MeshCentral remote-control server used in the logistics campaigns; this submission is limited to the exact reported IPv4 address. Source: https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/"
+}
