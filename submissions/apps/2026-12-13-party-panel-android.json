@@ -1,0 +1,11 @@
+{
+  "vendorLabel": "Party Panel Android malware",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.secure.android.manager",
+    "com.userdb.customer"
+  ],
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identifies these packages as a Party Panel first-stage dropper and second-stage SMS stealer and reports the signing certificate shared by both. Source-confirmed 2026-12-13, following the 2026-11-20 report: https://www.cloudsek.com/blog/inside-party-panel-android-banking-trojan-targeting-indian-banks Certificate omitted because the same certificate is already associated with another vendor in the baseline."
+}

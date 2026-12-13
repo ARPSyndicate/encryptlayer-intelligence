@@ -1,0 +1,9 @@
+{
+  "domain": "node3.sanaminfotech.online",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identifies this exact domain as a Party Panel WebSocket node in its 2026-11-20 banking-malware investigation; the domain was on clientHold. 2026-12-13 is the source-confirmation date: https://www.cloudsek.com/blog/inside-party-panel-android-banking-trojan-targeting-indian-banks"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "nesvermedia.com",
+  "matchSubdomains": true,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium identifies this domain in its phishing infrastructure IOC list and describes randomized campaign subdomains. Source confirmation on 2026-12-13, not a claim of current reachability: https://zimperium.com/blog/meilo-studio-junk-mail-infrastructure https://github.com/Zimperium/IOC/blob/master/2026-12-MeiloStudio/domains.csv"
+}
