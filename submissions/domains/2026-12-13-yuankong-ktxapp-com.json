@@ -1,0 +1,9 @@
+{
+  "domain": "ktxapp.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact host as yuankong Android malware command-and-control infrastructure. 2026-12-13 is the date of source confirmation, not a current traffic observation. https://www.starlabs.sg/blog/2026/10-yuankong-rat-the-android-remote-control-service-that-stamps-its-operators-names-into-every-build/"
+}

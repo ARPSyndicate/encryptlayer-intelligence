@@ -1,0 +1,9 @@
+{
+  "network": "206.82.1.14",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this IP as yuankong Android malware C2 infrastructure. Exact IP only; 2026-12-13 records source confirmation, not a claim of present activity. https://www.starlabs.sg/blog/2026/10-yuankong-rat-the-android-remote-control-service-that-stamps-its-operators-names-into-every-build/"
+}
