@@ -1,0 +1,15 @@
+{
+  "vendorLabel": "Manic",
+  "category": "MALWARE_C2",
+  "packages": [
+    "tech.intel.dialer.updater",
+    "org.lenovo.storage.processor",
+    "tech.apple.dialer.scheduler",
+    "io.motorola.secure.executor",
+    "org.honor.secure.helper",
+    "dev.huawei.media.helper"
+  ],
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric identifies these exact Android package names as manic droppers and/or malicious host or implant samples in its IOC appendix. 2026-12-13 is the source-confirmation date, not firsthand observation. https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+}
