@@ -1,0 +1,10 @@
+{
+  "vendorLabel": "Vwork",
+  "category": "MALWARE_C2",
+  "packages": [
+    "net.yy.vwork"
+  ],
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies these Android packages as a modified work-profile tool used by Gigabud; 2026-12-13 records source confirmation: https://www.group-ib.com/blog/vwork-app-cloning-gigabud-goldfactory/"
+}
