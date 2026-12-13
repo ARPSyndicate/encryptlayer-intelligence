@@ -1,0 +1,10 @@
+{
+  "vendorLabel": "alien",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.escape.glad"
+  ],
+  "dateObserved": "2026-12-08",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies this package in an analyzed alien Android malware sample; December 8, 2026 is its analysis date. https://tajapps.com/research/alien.html"
+}
