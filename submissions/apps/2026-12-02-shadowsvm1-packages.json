@@ -1,0 +1,11 @@
+{
+  "vendorLabel": "Shadow SVM1",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.bluewave.service",
+    "com.nexgen.gateway"
+  ],
+  "dateObserved": "2026-12-02",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies these package names as the installer and credential-stealing outer shell of Shadow SVM1 Android malware samples analyzed December 2, 2026. https://tajapps.com/research/shadowsvm1.html"
+}
