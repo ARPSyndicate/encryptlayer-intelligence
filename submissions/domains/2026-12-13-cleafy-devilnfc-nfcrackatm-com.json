@@ -1,0 +1,9 @@
+{
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Cleafy identifies this exact DevilNFC endpoint as C2 or relay infrastructure in its May 18, 2026 report. December 13 records source confirmation, not firsthand network observation. https://www.cleafy.com/cleafy-labs/nfc-relay-goes-local-how-ai-is-accelerating-a-new-wave-of-independent-malware-developers",
+  "domain": "nfcrackatm.com",
+  "matchSubdomains": false
+}

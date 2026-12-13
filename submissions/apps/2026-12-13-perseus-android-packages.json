@@ -1,0 +1,12 @@
+{
+  "vendorLabel": "Perseus",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.xcvuc.ocnsxn",
+    "com.tvtapps.live",
+    "com.streamview.players"
+  ],
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric identifies these three package names as a Perseus Android dropper and two distinct payload samples in its IOC appendix. December 13, 2026 records source confirmation, not an asserted first-seen date. https://www.threatfabric.com/blogs/perseus-dto-malware-that-takes-notes"
+}

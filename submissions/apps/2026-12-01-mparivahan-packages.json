@@ -1,0 +1,11 @@
+{
+  "vendorLabel": "NextGen mParivahan dropper",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.b8t5.frq9.d32t",
+    "com.transport.gov.in"
+  ],
+  "dateObserved": "2026-12-01",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies these exact Android package names as the fake mParivahan dropper and its encrypted banking-malware payload analyzed December 1, 2026. https://tajapps.com/research/mparivahan.html"
+}

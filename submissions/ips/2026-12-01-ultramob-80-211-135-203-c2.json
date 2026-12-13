@@ -1,0 +1,9 @@
+{
+  "network": "80.211.135.203",
+  "prefixLength": 32,
+  "category": "SPYWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-01",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS reports three UltraMob Android samples contacted this exact server on TCP/443 during analysis on December 1, 2026. Osservatorio Nessuno independently identifies it as the dedicated server hosting the UltraMob infrastructure. https://tajapps.com/research/ultramob.html https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/"
+}

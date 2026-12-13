@@ -1,0 +1,9 @@
+{
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-10-15",
+  "reportedBy": "Aether-0",
+  "evidence": "Accenture identified this exact IP as the hardcoded DimsHost backdoor C2 and notes activity from October 7\u201315, 2026; this is historical evidence. https://accenture.github.io/cyber-intelligence/apt43-dimshost/",
+  "network": "207.246.108.214",
+  "prefixLength": 32
+}

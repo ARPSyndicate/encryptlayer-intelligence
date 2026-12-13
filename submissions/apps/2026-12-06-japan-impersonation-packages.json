@@ -1,0 +1,16 @@
+{
+  "vendorLabel": "Japan impersonation droppers",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.utx2wr.wtfb.voj",
+    "com.oyifod.zyajms",
+    "com.ykyv.tdrqm",
+    "com.fagargd.ygai",
+    "com.bykovdf.rvnncxfi",
+    "com.cljzdoma.iiwp",
+    "com.yshvrsc.lir.wxcatwcx"
+  ],
+  "dateObserved": "2026-12-06",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies these exact Android packages as malware droppers impersonating Japanese public bodies and a utility; the last sample was analyzed December 6, 2026. https://tajapps.com/research/japan-impersonation.html"
+}
