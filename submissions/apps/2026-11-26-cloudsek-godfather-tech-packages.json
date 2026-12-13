@@ -1,0 +1,15 @@
+{
+  "vendorLabel": "Godfather Tech Flying Eagle",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.node.quick.pure",
+    "com.tool.move.good",
+    "com.ninja.magic.safe",
+    "com.acjvxogy.dfmtdk",
+    "net.mobile.gateway.sn55",
+    "com.icontrol.protector"
+  ],
+  "dateObserved": "2026-11-26",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identified these exact Android payload, dropper and panel stub packages within the Flying Eagle-derived fraud toolkit. The report publication date records source confirmation. https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+}
