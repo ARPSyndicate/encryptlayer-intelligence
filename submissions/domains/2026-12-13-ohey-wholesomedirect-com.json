@@ -1,0 +1,9 @@
+{
+  "domain": "wholesomedirect.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Ohey\u2019s 13 December 2026 IOC table identifies wholesomedirect.com as the WebSocket loader C2 referenced by compromised ambcrypto.com; the host failed DNS resolution (SERVFAIL) on 13 December. Exact-host scope; not claimed reachable today: https://ohey.ca/research/top-100k-web-threats-december-2026/"
+}

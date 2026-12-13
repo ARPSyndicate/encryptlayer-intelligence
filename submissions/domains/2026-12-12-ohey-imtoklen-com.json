@@ -1,0 +1,9 @@
+{
+  "domain": "imtoklen.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-12",
+  "reportedBy": "Aether-0",
+  "evidence": "Ohey\u2019s 13 December 2026 IOC table identifies imtoklen.com, seen 12 December, as a C2 server for the Caishen iOS exploit kit. Exact-host scope; this records the source-reported 2026-12-12 observation, not a claim of current reachability: https://ohey.ca/research/top-100k-web-threats-december-2026/"
+}

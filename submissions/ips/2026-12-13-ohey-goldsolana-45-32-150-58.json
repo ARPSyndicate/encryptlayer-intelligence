@@ -1,0 +1,9 @@
+{
+  "network": "45.32.150.58",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Ohey\u2019s 13 December 2026 IOC table maps the live goldsolana.shop unified_loader.js C2 and device-fingerprint collector to this Vultr France address. Single address only; source confirmation and observation date: 2026-12-13: https://ohey.ca/research/top-100k-web-threats-december-2026/"
+}

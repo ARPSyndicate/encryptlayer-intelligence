@@ -1,0 +1,9 @@
+{
+  "domain": "goldsolana.shop",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Ohey\u2019s 13 December 2026 sweep identifies goldsolana.shop as the live unified_loader.js C2 and /vs/ device-fingerprint collector for the Coruna/DarkSword iPhone exploit kit. Source confirmation and observation date: 2026-12-13: https://ohey.ca/research/top-100k-web-threats-december-2026/"
+}
