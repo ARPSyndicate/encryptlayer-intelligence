@@ -1,0 +1,9 @@
+{
+  "domain": "api.nvalt-manager.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "FortiGuard identifies this exact host as the Nvalt C2 endpoint in its December 10, 2026 analysis of the PureHVNC delivery chain. 2026-12-13 is the source-confirmation date: https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat"
+}
