@@ -1,0 +1,9 @@
+{
+  "domain": "bnbnhura.top",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact hostname as remcontrol Android malware C2 host. 2026-12-13 records source confirmation, not a claim of present activity: https://www.group-ib.com/blog/remcontrol-android-banking-trojan/"
+}
