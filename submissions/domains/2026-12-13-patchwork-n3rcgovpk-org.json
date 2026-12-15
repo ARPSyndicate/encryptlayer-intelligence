@@ -1,0 +1,9 @@
+{
+  "domain": "n3rcgovpk.org",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB lists this exact hostname in its table of Patchwork C2 domains and origin servers. 2026-12-13 records source confirmation of the December 3 report, not current activity: https://www.group-ib.com/blog/patchwork-exposed/"
+}

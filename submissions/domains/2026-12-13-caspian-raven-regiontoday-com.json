@@ -1,0 +1,9 @@
+{
+  "domain": "regiontoday.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Check Point identifies this exact host as a Caspian Raven malware C2 in its December 9, 2026 analysis; 2026-12-13 is source confirmation, not firsthand observation. https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+}

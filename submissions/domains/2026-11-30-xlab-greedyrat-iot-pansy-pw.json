@@ -1,0 +1,9 @@
+{
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-30",
+  "reportedBy": "Aether-0",
+  "evidence": "QiAnXin XLab lists this exact endpoint as GreedyRat MQTT C2 or its related Telegram backdoor C2 in its November 30, 2026 investigation; date records source confirmation. https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+  "domain": "iot.pansy.pw",
+  "matchSubdomains": false
+}

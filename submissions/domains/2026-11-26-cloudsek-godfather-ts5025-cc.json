@@ -1,0 +1,9 @@
+{
+  "domain": "ts5025.cc",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-26",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identifies this host as a configured command server in Android fraud toolkit builds recovered from the seller workspace. Publication date records source confirmation, not current activity. https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+}

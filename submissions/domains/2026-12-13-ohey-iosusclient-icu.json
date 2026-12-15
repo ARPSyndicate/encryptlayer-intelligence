@@ -1,0 +1,9 @@
+{
+  "domain": "iosusclient.icu",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Ohey\u2019s 13 December 2026 top-100,000 sweep identifies iosusclient.icu as the live unified_loader.js C2 server for its Coruna/DarkSword iPhone exploit kit (rank #52,643). Source confirmation and observation date: 2026-12-13: https://ohey.ca/research/top-100k-web-threats-december-2026/"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "managecare.in",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB lists this exact hostname under CyberDakait phishing domains. The report describes bank impersonation and forms collecting card and banking credentials. Source confirmed 2026-12-13; no current activity is implied: https://www.group-ib.com/blog/cyberdakait-seven-android-trojans-indian-banking/"
+}

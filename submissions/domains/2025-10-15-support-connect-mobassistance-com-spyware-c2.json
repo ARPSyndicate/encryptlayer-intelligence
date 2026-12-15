@@ -1,0 +1,9 @@
+{
+  "domain": "support-connect.mobassistance.com",
+  "matchSubdomains": false,
+  "category": "SPYWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2025-10-15",
+  "reportedBy": "Aether-0",
+  "evidence": "UltraMob spyware uses this exact host as its activation and update C2 backend; the date is the source-reported first-seen date. https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/"
+}

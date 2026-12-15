@@ -1,0 +1,9 @@
+{
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-07",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies this exact endpoint as golosru Android malware C2, recovered from sample configuration or observed network traffic during its analysis on 2026-12-07. The date does not claim current reachability. https://tajapps.com/research/golosru.html",
+  "domain": "cloudstat-apisk.shop",
+  "matchSubdomains": false
+}

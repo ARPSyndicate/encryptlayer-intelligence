@@ -1,0 +1,14 @@
+{
+  "vendorLabel": "Fake card-service Android trojan",
+  "category": "MALWARE_C2",
+  "packages": [
+    "org.novaad.stoneyz",
+    "net.stonefc.softtpn",
+    "io.quickapps.lab",
+    "com.obdevmrszropn.vdevopnabhioncbhp.phonecallui",
+    "net.forgehg.ambervil"
+  ],
+  "dateObserved": "2026-12-03",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identifies these Android package names as fake card-service droppers and banking trojan payloads in its December 2026 investigation. https://www.cloudsek.com/blog/fake-card-service-android-apps-target-indian-bank-customers"
+}

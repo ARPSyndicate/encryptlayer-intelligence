@@ -1,0 +1,10 @@
+{
+  "vendorLabel": "888rat",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.example.dat.a8andoserverx"
+  ],
+  "dateObserved": "2026-12-08",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies this package in an analyzed 888rat Android malware sample; December 8, 2026 is its analysis date. https://tajapps.com/research/888rat.html"
+}

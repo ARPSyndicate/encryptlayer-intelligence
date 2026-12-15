@@ -1,0 +1,11 @@
+{
+  "vendorLabel": "UltraMob",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.smart.scan.installer",
+    "com.smart.scan"
+  ],
+  "dateObserved": "2026-11-30",
+  "reportedBy": "Aether-0",
+  "evidence": "Osservatorio Nessuno identifies these Android packages as the UltraMob spyware installer and successive permission-checking and silent agent stages; November 30 is the report publication date. https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/"
+}

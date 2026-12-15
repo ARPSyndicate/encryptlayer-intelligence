@@ -1,0 +1,9 @@
+{
+  "network": "37.114.50.174",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this IP as klopatra Android malware C2 infrastructure. Exact IP only; 2026-12-13 records source confirmation, not a claim of present activity. https://www.cleafy.com/cleafy-labs/klopatra-exposing-a-new-android-banking-trojan-operation-with-roots-in-turkey"
+}

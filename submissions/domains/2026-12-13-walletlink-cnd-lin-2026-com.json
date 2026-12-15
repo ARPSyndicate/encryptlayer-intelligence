@@ -1,0 +1,9 @@
+{
+  "domain": "cnd-lin-2026.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact host as walletlink malware C2 infrastructure. 2026-12-13 is the date of source confirmation, not a claim of current traffic: https://www.cleafy.com/cleafy-labs/walletlink-a-malicious-browser-extension-adapted-for-fraud-operations"
+}

@@ -1,0 +1,9 @@
+{
+  "network": "199.247.6.61",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact IP as playpraetor bot communication IP. 2026-12-13 records source confirmation, not a claim of present activity: https://www.cleafy.com/cleafy-labs/playpraetors-evolving-threat-how-chinese-speaking-actors-globally-scale-an-android-rat"
+}

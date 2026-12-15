@@ -1,0 +1,10 @@
+{
+  "vendorLabel": "spyagent",
+  "category": "MALWARE_C2",
+  "packages": [
+    "metrseh.lugaf.hchbb"
+  ],
+  "dateObserved": "2026-11-30",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies this exact package in a spyagent Android malware sample analyzed November 30, 2026. https://tajapps.com/research/spyagent.html"
+}

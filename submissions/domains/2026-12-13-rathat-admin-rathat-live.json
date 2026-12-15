@@ -1,0 +1,9 @@
+{
+  "domain": "admin.rathat.live",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact host as rathat Android malware command-and-control infrastructure. 2026-12-13 is the date of source confirmation, not a current traffic observation. https://www.cleafy.com/cleafy-labs/from-blackcat-to-panda-workshop-inside-the-evolving-c2-panel-behind-rathat"
+}

@@ -1,0 +1,13 @@
+{
+  "vendorLabel": "Trickmo",
+  "category": "MALWARE_C2",
+  "packages": [
+    "com.app16330.core20461",
+    "com.app15318.core1173",
+    "uncle.collop416.wifekin78",
+    "nibong.lida531.butler836"
+  ],
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "ThreatFabric identifies these exact Android package names as trickmo droppers and/or malicious host or implant samples in its IOC appendix. 2026-12-13 is the source-confirmation date, not firsthand observation. https://www.threatfabric.com/blogs/new-trickmo-variant-device-take-over-malware-targeting-banking-fintech-wallet-auth-app"
+}

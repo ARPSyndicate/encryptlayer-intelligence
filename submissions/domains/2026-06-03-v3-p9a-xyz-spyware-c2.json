@@ -1,0 +1,9 @@
+{
+  "domain": "v3.p9a.xyz",
+  "matchSubdomains": false,
+  "category": "SPYWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-06-03",
+  "reportedBy": "Aether-0",
+  "evidence": "TZRat Android malware hardcodes this hostname for registration, command delivery and exfiltration. ESET observed the malware in September\u2013October 2026. https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/"
+}

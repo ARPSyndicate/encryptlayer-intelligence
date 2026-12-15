@@ -1,0 +1,9 @@
+{
+  "network": "157.90.179.116",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact IP as remcontrol operator panel IP. 2026-12-13 records source confirmation, not a claim of present activity: https://www.group-ib.com/blog/remcontrol-android-banking-trojan/"
+}

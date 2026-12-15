@@ -1,0 +1,9 @@
+{
+  "network": "185.100.87.223",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact IP as a windrelay NFC-relay C2 endpoint. 2026-12-13 is the source-confirmation date; no current activity is asserted: https://www.group-ib.com/blog/windrelay-nfc-spynote-rat-combo-fraud/"
+}

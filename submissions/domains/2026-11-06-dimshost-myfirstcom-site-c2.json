@@ -1,0 +1,9 @@
+{
+  "category": "MALWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-06",
+  "reportedBy": "Aether-0",
+  "evidence": "Accenture reports this domain received stage-3 implant requests and lists the command polling paths, as of November 6, 2026. https://accenture.github.io/cyber-intelligence/apt43-dimshost/",
+  "domain": "myfirstcom.site",
+  "matchSubdomains": false
+}

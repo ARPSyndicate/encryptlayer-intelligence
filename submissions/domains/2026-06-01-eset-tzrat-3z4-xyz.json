@@ -1,0 +1,9 @@
+{
+  "domain": "3z4.xyz",
+  "matchSubdomains": false,
+  "category": "SPYWARE_C2",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-06-01",
+  "reportedBy": "Aether-0",
+  "evidence": "ESET identified this exact hostname as a TZRat operator administration panel. The reported first-seen date is preserved; ESET states observed samples used a different hardcoded C2 hostname. https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/"
+}

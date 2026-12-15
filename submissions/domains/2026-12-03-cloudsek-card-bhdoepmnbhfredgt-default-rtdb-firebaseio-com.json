@@ -1,0 +1,9 @@
+{
+  "domain": "bhdoepmnbhfredgt-default-rtdb.firebaseio.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-03",
+  "reportedBy": "Aether-0",
+  "evidence": "CloudSEK identifies this exact Firebase tenant as the data store and C2 for a fake card-service Android banking trojan. https://www.cloudsek.com/blog/fake-card-service-android-apps-target-indian-bank-customers"
+}

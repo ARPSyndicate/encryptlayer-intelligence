@@ -1,0 +1,9 @@
+{
+  "domain": "skt.3n7wj.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source lists this exact hostname as an redhook malware command or data collection host. 2026-12-13 is the date of source confirmation, not a claim of current traffic or reachability: https://www.group-ib.com/blog/redhook-android-rat-upgraded/"
+}

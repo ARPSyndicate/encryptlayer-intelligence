@@ -1,0 +1,25 @@
+{
+  "vendorLabel": "KIO dropper kit",
+  "category": "MALWARE_C2",
+  "packages": [
+    "app.vmgm.iaxlw.ty31",
+    "org.rfjfuy.inzijcf.zpz83",
+    "org.hxrky.snwdh.iwb53",
+    "net.gmhn.jorlu.el36",
+    "io.ujbaifp.jfypau.qobp22",
+    "com.finnre.kpek.ae14",
+    "net.wdw.hhqcoewx.sbew52",
+    "com.iqfps.hbscsfk.cofw24",
+    "app.yeyvy.vmbf.wh65",
+    "net.bdvtrl.nvjas.zj90",
+    "net.wujoyp.hagbo.tbte31",
+    "net.tcjtma.uzuaicrb.pqug12",
+    "io.ibyuq.adouzy.jaid21",
+    "io.kvhjcp.cxptppme.jjh64",
+    "io.rktjv.nexjapj.ityz04",
+    "org.hmybv.gnmqpmi.hkdi27"
+  ],
+  "dateObserved": "2026-12-03",
+  "reportedBy": "Aether-0",
+  "evidence": "TAJ APPS identifies these exact Android packages as KIO dropper kit builds in samples analyzed December 2\u20133, 2026. Impersonated legitimate app-store package names are excluded. https://tajapps.com/research/kio001.html"
+}

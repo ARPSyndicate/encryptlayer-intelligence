@@ -1,0 +1,9 @@
+{
+  "network": "8.210.203.136",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "The source identifies this exact IP as softwareok malware command-and-control infrastructure. 2026-12-13 records source confirmation, not a claim of current activity. https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+}

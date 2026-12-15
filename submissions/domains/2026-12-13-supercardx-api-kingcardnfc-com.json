@@ -1,0 +1,9 @@
+{
+  "domain": "api.kingcardnfc.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-13",
+  "reportedBy": "Aether-0",
+  "evidence": "Cleafy lists this exact host as a SuperCard X C2 server for relaying NFC payment-card data. 2026-12-13 is the source-confirmation date, not a claim of current activity: https://www.cleafy.com/cleafy-labs/supercardx-exposing-chinese-speaker-maas-for-nfc-relay-fraud-operation"
+}
