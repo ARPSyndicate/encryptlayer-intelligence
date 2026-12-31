@@ -1,0 +1,9 @@
+{
+  "domain": "estoque.lojalumaia.store",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-29",
+  "reportedBy": "Aether-0",
+  "evidence": "FortiGuard Labs decodes this host as the browser extension's C2 URL (/cdn/ping); the extension registers victims and exfiltrates cookies, screenshots, requests, and form data over HTTPS/WebSockets. https://www.fortinet.com/blog/threat-research/portuguese-pop-up-campaign-uses-browser-extensions-to-steal-financial-data"
+}

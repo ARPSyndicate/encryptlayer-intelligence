@@ -1,0 +1,9 @@
+{
+  "domain": "positions-camping-capitol-helping.trycloudflare.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-22",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware identifies this exact Cloudflare Tunnel hostname as a telemetry endpoint reporting infected-machine profiles in the active campaign. https://opensourcemalware.com/blog/skills-sh-pushing-malware"
+}

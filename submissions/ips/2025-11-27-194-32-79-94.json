@@ -1,0 +1,9 @@
+{
+  "network": "194.32.79.94",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2025-11-27",
+  "reportedBy": "Aether-0",
+  "evidence": "Cleafy's Albiriox IOC appendix identifies this exact IP as the Android banking trojan's C2 server on TCP/5555. https://www.cleafy.com/cleafy-labs/albiriox-rat-mobile-malware-targeting-global-finance-and-crypto-wallets"
+}

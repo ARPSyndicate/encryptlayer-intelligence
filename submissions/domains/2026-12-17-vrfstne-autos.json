@@ -1,0 +1,9 @@
+{
+  "domain": "vrfstne.autos",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium lists this exact host among 471 domains actively serving the mobile-only Kylin DHL phishing kit as of 2026-12-17; the kit harvests payment data and one-time codes. https://zimperium.com/blog/extended-rapid-response-zimperium-uncovers-a-471-new-domains-behind-the-kylin-dhl-impersonation-smishing-kit"
+}

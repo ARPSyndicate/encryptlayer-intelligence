@@ -1,0 +1,9 @@
+{
+  "network": "23.153.36.230",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-10",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB identifies this exact IP as a CyberSuperMan/airSuperMAN operator control endpoint or Chisel C2 server used in the intrusion, with the service ports and roles described in the report. https://www.group-ib.com/blog/cybersuperman-ai-agent/"
+}

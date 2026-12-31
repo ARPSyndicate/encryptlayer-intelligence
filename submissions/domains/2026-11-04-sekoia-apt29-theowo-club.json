@@ -1,0 +1,9 @@
+{
+  "domain": "theowo.club",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-04",
+  "reportedBy": "Aether-0",
+  "evidence": "Sekoia's 2026-11-04 technical report identifies this exact host as attacker-controlled AiTM reverse proxy impersonating OWO hotel and injecting malicious exploit JavaScript; the report says it was offline. The publication date is used as source-confirmation date. https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "myrepis.gd",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-10-10",
+  "reportedBy": "Aether-0",
+  "evidence": "KSI Digital identifies this exact domain as malware-controlled DNS infrastructure carrying XOR-encoded Mirai command-server addresses; the decoded C2 servers were confirmed live in an isolated lab. https://www.ksi-digital.com/en/blog/mirai-xor-dns-c2/"
+}

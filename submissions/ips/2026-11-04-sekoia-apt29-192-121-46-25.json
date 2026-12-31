@@ -1,0 +1,9 @@
+{
+  "network": "192.121.46.25",
+  "prefixLength": 32,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-04",
+  "reportedBy": "Aether-0",
+  "evidence": "Sekoia's 2026-11-04 technical report maps this IP to hosting the america250.holiday AiTM reverse proxy in the APT29 mobile exploit and spyware chain. The publication date is used as source-confirmation date. https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+}

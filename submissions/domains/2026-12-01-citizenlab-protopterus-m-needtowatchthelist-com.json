@@ -1,0 +1,9 @@
+{
+  "domain": "m.needtowatchthelist.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-01",
+  "reportedBy": "Aether-0",
+  "evidence": "Citizen Lab Report 196 (published 2026-12-01) lists this exact host as a Protopterus Windows malware C2 for the 2026 sample; the report documents periodic HTTPS check-ins, command polling, command output, and stolen-file/keylog or audio exfiltration through its C2 endpoints. The publication date is used as source-confirmation date. https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/"
+}

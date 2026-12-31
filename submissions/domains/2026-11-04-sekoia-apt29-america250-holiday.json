@@ -1,0 +1,9 @@
+{
+  "domain": "america250.holiday",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-04",
+  "reportedBy": "Aether-0",
+  "evidence": "Sekoia's 2026-11-04 technical report identifies this exact host as attacker-controlled AiTM reverse proxy impersonating america250.org and injecting malicious exploit JavaScript. The publication date is used as source-confirmation date. https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+}

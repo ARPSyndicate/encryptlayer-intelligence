@@ -1,0 +1,9 @@
+{
+  "domain": "chalx.live",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-02-25",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware identifies this domain as a 2026 C2 rotation stored by the campaign contract, first recorded on 2026-02-25. https://opensourcemalware.com/blog/skills-sh-pushing-malware"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "dziro.icu",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-14",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium's Coruna/DarkSword update identifies this exact host as malware C2, command-result, logging, or exfiltration infrastructure, including extracted endpoints and observed HTTP responses. https://zimperium.com/blog/ghostwaves-and-ghostblade-how-coruna-and-darksword-evolved-into-multi-chain-ios-delivery-hubs Also documented by: Zimperium's Coruna/DarkSword update identifies this exact host as malware C2, command-result, logging, or exfiltration infrastructure, including extracted endpoints and observed HTTP responses. https://zimperium.com/blog/ghostwaves-and-ghostblade-how-coruna-and-darksword-evolved-into-multi-chain-ios-delivery-hubs Also documented by: Zimperium's Coruna/DarkSword update identifies this exact host as malware C2, command-result, logging, or exfiltration infrastructure, including extracted endpoints and observed HTTP responses. https://zimperium.com/blog/ghostwaves-and-ghostblade-how-coruna-and-darksword-evolved-into-multi-chain-ios-delivery-hubs"
+}

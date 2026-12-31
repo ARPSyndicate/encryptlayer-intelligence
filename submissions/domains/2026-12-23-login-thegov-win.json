@@ -1,0 +1,9 @@
+{
+  "domain": "login.thegov.win",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-23",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB identifies this domain in the Linux rootkit report's network IOC list as attacker C2 infrastructure. https://www.group-ib.com/blog/linux-kill-chain-phantom-dropper-rootkit/"
+}

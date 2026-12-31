@@ -1,0 +1,9 @@
+{
+  "domain": "appuser.online",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Proofpoint attributes appuser.online to the TA393 targeted credential-phishing campaign as phishing and credential-harvesting infrastructure; the report gives first-seen month 2026-08. dateObserved records source confirmation from the report published 2026-12-16, not firsthand traffic observation. https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+}

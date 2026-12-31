@@ -1,0 +1,9 @@
+{
+  "domain": "iyegjb.cc",
+  "matchSubdomains": false,
+  "category": "ADWARE_TRACKER",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-11-04",
+  "reportedBy": "Aether-0",
+  "evidence": "Confiant's MoldyRoost analysis shows its iOS-only loader sending a device identifier, OS version, model, build and in-app-browser data via POST /hx to this exact host. This is a dedicated tracking/telemetry endpoint in the drive-by exploit chain; the report\u2019s code excerpt confirms the outbound beacon. 2026-11-04 is the report\u2019s stated start date for this changed loader behavior. https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+}
