@@ -1,0 +1,9 @@
+{
+  "domain": "support.serevantaitalio.pro",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-07",
+  "reportedBy": "Aether-0",
+  "evidence": "Jamf Threat Labs identifies this exact hostname as a LawfulRAT command relay or live-support WebSocket endpoint used by the macOS RAT over TLS on port 443. https://www.jamf.com/blog/lawfulrat-macos-rat/"
+}

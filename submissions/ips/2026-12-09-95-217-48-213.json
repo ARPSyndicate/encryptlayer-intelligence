@@ -1,0 +1,9 @@
+{
+  "network": "95.217.48.213",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-09",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB lists this exact address as a SimpleHelp /access or observed SimpleHelp protocol server used by Operation Fake Badge clients for remote operator control. https://www.group-ib.com/blog/operation-fake-badge/"
+}

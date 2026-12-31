@@ -1,0 +1,9 @@
+{
+  "network": "43.131.18.112",
+  "prefixLength": 32,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-17",
+  "reportedBy": "Aether-0",
+  "evidence": "Zimperium reports 471 active Kylin phishing-kit domains concentrated on this single server, serving a DHL impersonation flow that harvests card data and one-time codes. https://zimperium.com/blog/extended-rapid-response-zimperium-uncovers-a-471-new-domains-behind-the-kylin-dhl-impersonation-smishing-kit"
+}

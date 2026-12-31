@@ -1,0 +1,9 @@
+{
+  "domain": "rovider.net",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-09",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB lists this exact hostname as a SimpleHelp /access server used by Operation Fake Badge clients for remote operator control. https://www.group-ib.com/blog/operation-fake-badge/"
+}
