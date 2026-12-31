@@ -1,0 +1,9 @@
+{
+  "domain": "uaetoun.org",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Proofpoint attributes uaetoun.org to the TA393 targeted credential-phishing campaign as actor-controlled phishing sender domain; the report gives first-seen month 2026-09. dateObserved records source confirmation from the report published 2026-12-16, not firsthand traffic observation. https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+}

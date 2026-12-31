@@ -1,0 +1,9 @@
+{
+  "domain": "clou-dprotect.com",
+  "matchSubdomains": false,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-03-02",
+  "reportedBy": "Aether-0",
+  "evidence": "OpenSourceMalware identifies this as a campaign dead-drop domain; a campaign-linked contract deployed on 2026-03-02 currently holds this URL. https://opensourcemalware.com/blog/skills-sh-pushing-malware"
+}

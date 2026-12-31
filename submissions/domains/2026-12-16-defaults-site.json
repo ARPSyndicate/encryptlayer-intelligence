@@ -1,0 +1,9 @@
+{
+  "domain": "defaults.site",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-16",
+  "reportedBy": "Aether-0",
+  "evidence": "Proofpoint attributes defaults.site to the TA393 targeted credential-phishing campaign as phishing and credential-harvesting infrastructure; the report gives first-seen month 2025-11. dateObserved records source confirmation from the report published 2026-12-16, not firsthand traffic observation. https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+}
