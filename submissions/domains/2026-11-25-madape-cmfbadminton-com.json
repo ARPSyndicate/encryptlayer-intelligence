@@ -1,0 +1,9 @@
+{
+  "domain": "cmfbadminton.com",
+  "matchSubdomains": false,
+  "category": "PHISHING",
+  "severity": "HIGH",
+  "dateObserved": "2026-11-25",
+  "reportedBy": "Aether-0",
+  "evidence": "Group-IB's 2026-11-25 MadApe report lists this exact host in its network IOC URLs for attacker-controlled Microsoft Device Code phishing components. Example listed URL: https://cmfbadminton.com/sigaa3f. The date records source-confirmation/report timing, not current reachability. https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/"
+}
