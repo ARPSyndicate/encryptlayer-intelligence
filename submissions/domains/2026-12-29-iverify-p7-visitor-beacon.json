@@ -1,0 +1,9 @@
+{
+  "domain": "2695ce4lgeh-ncrwdrci0.org",
+  "matchSubdomains": false,
+  "category": "ADWARE_TRACKER",
+  "severity": "MEDIUM",
+  "dateObserved": "2026-12-29",
+  "reportedBy": "Aether-0",
+  "evidence": "iVerify's 2026-12-29 IOC table identifies this exact domain as the visitor beacon on websites loading the P7 iPhone stealer kit (first seen 2026-11-03), which tracks visitors reaching the malicious kit. It is not one of the shared cloud storage buckets. https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+}

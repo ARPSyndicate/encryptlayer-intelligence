@@ -1,0 +1,9 @@
+{
+  "domain": "spiceperf9ctpxwx.net",
+  "matchSubdomains": false,
+  "category": "SPYWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-29",
+  "reportedBy": "Aether-0",
+  "evidence": "iVerify's 2026-12-29 technical report lists this exact domain as an upload server for the P7 iPhone stealer and/or the related Coruna-linked iOS stealer (business-parent); infected devices sent stolen credentials, wallet data, messages, or other collected files to the listed upload servers. This is the report publication/source-confirmation date, not a claim that this exact server remains reachable today. https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+}

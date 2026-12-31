@@ -1,0 +1,9 @@
+{
+  "network": "185.207.14.33",
+  "prefixLength": 32,
+  "category": "MALWARE_C2",
+  "severity": "HIGH",
+  "dateObserved": "2026-12-27",
+  "reportedBy": "Aether-0",
+  "evidence": "Synaptic Security's 2026-12-27 static analysis identifies this exact IP on port 443 as a C2 for the UAC-0184 ZR Agent Rust RAT in the December 22/23 wave (delivery path /Ch1tK41gs/). The agent polls /gate, receives commands, executes them, and returns results. The publication date is used as source-confirmation date. https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+}
