@@ -1,7 +1,13 @@
 {
   "feedVersion": "1",
-  "generatedAt": "2026-12-15T11:42:20Z",
+  "generatedAt": "2026-12-31T19:02:10Z",
   "ipEntries": [
+    {
+      "network": "194.32.79.94",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
     {
       "network": "185.205.187.108",
       "prefixLength": 32,
@@ -433,6 +439,18 @@
       "prefixLength": 32,
       "category": "SPYWARE_C2",
       "severity": "MEDIUM"
+    },
+    {
+      "network": "188.190.17.232",
+      "prefixLength": 32,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "network": "192.121.46.25",
+      "prefixLength": 32,
+      "category": "PHISHING",
+      "severity": "HIGH"
     },
     {
       "network": "129.121.120.121",
@@ -1233,6 +1251,96 @@
       "severity": "HIGH"
     },
     {
+      "network": "144.126.149.104",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "144.91.98.162",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "154.53.50.197",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "185.196.10.48",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "86.106.143.132",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "86.106.143.249",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "95.217.48.213",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "148.66.13.70",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "154.36.161.241",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "156.240.9.93",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "186.241.121.142",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "186.244.247.196",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "23.132.132.30",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "23.153.36.167",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "23.153.36.230",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
       "network": "185.203.116.18",
       "prefixLength": 32,
       "category": "MALWARE_C2",
@@ -1324,6 +1432,24 @@
     },
     {
       "network": "206.82.1.14",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "43.131.18.112",
+      "prefixLength": 32,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "network": "185.207.14.33",
+      "prefixLength": 32,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "network": "5.253.57.231",
       "prefixLength": 32,
       "category": "MALWARE_C2",
       "severity": "HIGH"
@@ -2025,6 +2151,12 @@
       "matchSubdomains": false,
       "category": "MALWARE_C2",
       "severity": "MEDIUM"
+    },
+    {
+      "domain": "myrepis.gd",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
     },
     {
       "domain": "arusupport-region1-webhook.online",
@@ -2897,9 +3029,27 @@
       "severity": "MEDIUM"
     },
     {
+      "domain": "iyegjb.cc",
+      "matchSubdomains": false,
+      "category": "ADWARE_TRACKER",
+      "severity": "MEDIUM"
+    },
+    {
       "domain": "ad.starx-net.com",
       "matchSubdomains": false,
       "category": "SPYWARE_C2",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "america250.holiday",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "theowo.club",
+      "matchSubdomains": false,
+      "category": "PHISHING",
       "severity": "MEDIUM"
     },
     {
@@ -3726,6 +3876,384 @@
     },
     {
       "domain": "webmail.cabelenet.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "adastraerrans.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "afkarperfumes.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "albairaqllc.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "alliadesigns.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "antaiyimin.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "autheti.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "boltonmassachusetts.us",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "c2slogistics.online",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cepoffices.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cmfbadminton.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "displayresearchinc.org",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "durakdisplay.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "durakdisplay.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "encryptedfolder.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "excellcoatings.ca",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "goucairen.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "haoekang.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "healthy39.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "healthy39.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "householdwares.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "hvacpik.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "immersive.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "industryspotlightreport.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "innovizeltd.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "innovizeltd.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ircjunx.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "itencrypted.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "jona-construction.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "kecifang.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "kecifang.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "koenig-usa.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "lcscenter.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "liva-fit.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "lvborses.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "mahogany-records.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "nctravelme.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "neottdesign.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "neottdesign.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "nngresearch.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "nsboards.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "nxinet.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "nysndigital.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "opticaberl.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "patousducourtaou.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "pilschip.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "planer7.online",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "plymouthdentist.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "powerlivings.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "schunk-usa.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "sessivesnet.us",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "sonicweaversinc.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "sucosos.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "swisstowerant.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "szwhtl.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "tardgvhse.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "telesismgmt.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "thenextplanet.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "travestiilan.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "uggsbootsoutletonlines.us",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "unitedkrew.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "uouso.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "wbconnecticut.net",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "zakosta.info",
       "matchSubdomains": false,
       "category": "PHISHING",
       "severity": "HIGH"
@@ -5603,6 +6131,18 @@
       "severity": "MEDIUM"
     },
     {
+      "domain": "m.needtowatchthelist.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "pcstroretimmyfor4.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
       "domain": "bhdoepmnbhfredgt-default-rtdb.firebaseio.com",
       "matchSubdomains": false,
       "category": "MALWARE_C2",
@@ -5610,6 +6150,12 @@
     },
     {
       "domain": "mpolkmondho-default-rtdb.firebaseio.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "support.serevantaitalio.pro",
       "matchSubdomains": false,
       "category": "MALWARE_C2",
       "severity": "HIGH"
@@ -5640,6 +6186,48 @@
     },
     {
       "domain": "telemetry-node.me",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ddncsoso.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "info-sospolice-pdf.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "invoicpolice.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ispolic.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "rovider.net",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "simpelpdf.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "sumsinvois.com",
       "matchSubdomains": false,
       "category": "MALWARE_C2",
       "severity": "HIGH"
@@ -6648,6 +7236,1032 @@
     },
     {
       "domain": "www.ktxapp.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ac.applecache.top",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "b5ido-8qg3j96fsd1.lol",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bodpp.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bqcrmx.cc",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "c.k8n8.shop",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cgmzj.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dziro.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "hvrjp.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "hygwk.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ihuvm.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "qrpmmq.cc",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ugzag.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "zsnuv.icu",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "alertinfo.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "appuser.online",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "authinc.help",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "com-ar.re",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dashboards.onl",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "defaultaccess.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "defaults.site",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "defaultsync.cloud",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "digitaleid.ae",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "drive.idstatus.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "emails.media",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "idstatus.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "joinwebmeeting.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "mediamail.news",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "mfadata.cc",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "msenonline.live",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "msidweb.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "msliteonline.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "msupdate.co",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "oauthsync.link",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "psecure.online",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "publish.email",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "uaemissions.com",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "uaetoun.org",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "updates.onl",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "visituae.events",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "web-signal.org",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "webqr.org",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzkf.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzkv.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzve.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzvn.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzxv.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "arstzxv.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "athsrvy.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "atsrvdz.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "axvrtns.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "axvrzko.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "axvrzkr.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bfthfsr.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bfthfst.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bfthsrv.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bfthsrv.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bnltrns.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bnltrnz.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bnltrws.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "brstzk.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bthsrvy.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bxzsrth.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "bxzsrtn.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "creaznf.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "creaznf.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "crovntf.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "crovnty.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "crovntz.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ctsrvnf.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ctsrvnl.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ctsrvno.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cxzsrtn.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cxzsvoy.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cxzsvoy.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cxzsvre.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "cxzsvro.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dnrlvst.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dnrlvsx.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dnrlvsy.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "dreaznf.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drenvk.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drneazf.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drneazf.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drneazy.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drneozy.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drnsfva.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drnsfve.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drnsfvx.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drntzkd.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drntzkd.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "eaovstr.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "eaovstz.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "eoafstd.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "eoafstz.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "erntzkv.hair",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "erntzkv.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "erstzwd.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "erstzwd.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "evnstxz.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frnltvo.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frnvxtz.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frstzkd.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frstzkd.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frstzkv.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frstzkw.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frtzxsv.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frtzxvf.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "frtzxvu.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grnltoa.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grnltoe.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grnltve.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grnltve.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grnltvo.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grvzstx.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "grvzstx.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "gstzvft.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "hfknsty.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "htzkvwr.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "htzkvwr.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ivrston.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "iwrtzxv.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "iwstzxv.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "jrlvkrn.cfd",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ktxzvrn.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ktxzvrn.sbs",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ornestp.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "ornestp.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvnstx.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvnstx.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvnstz.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvntze.skin",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvntzk.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvntzk.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvnwfs.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "orvnwft.cyou",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "stzkvnd.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "stzkvnr.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "stzkvny.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrfstne.autos",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrfstno.autos",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrfstnt.autos",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrnesta.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrnesto.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrnesto.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrnestp.bond",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "vrnestz.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "wrnvfst.icu",
+      "matchSubdomains": false,
+      "category": "PHISHING",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "login.thegov.win",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "estoque.lojalumaia.store",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "3cmelodybeginy.com",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "boy-excess7jno.org",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "chlmbt.cc",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "danger0fanzmo7.io",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "drastic5myth9o.net",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "eavalidaddi2te.net",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "fancyseed53gj2.com",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "feidud.cc",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "filmstrike88xz.com",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "flnlwx.cc",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "friendt3ibeaugust.net",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "hudiea.cc",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "kq7bstractfluid.info",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "legal3djpullij.com",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "po5ntxjjrapidp.org",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "pony47couchmso.org",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "rate4base3xxf3.com",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "spiceperf9ctpxwx.net",
+      "matchSubdomains": false,
+      "category": "SPYWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "2695ce4lgeh-ncrwdrci0.org",
+      "matchSubdomains": false,
+      "category": "ADWARE_TRACKER",
+      "severity": "MEDIUM"
+    },
+    {
+      "domain": "chalx.live",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "clou-dprotect.com",
+      "matchSubdomains": false,
+      "category": "MALWARE_C2",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "positions-camping-capitol-helping.trycloudflare.com",
       "matchSubdomains": false,
       "category": "MALWARE_C2",
       "severity": "HIGH"
